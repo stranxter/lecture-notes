@@ -1,0 +1,5 @@
+<expression> ::= <number> | <variable>
+<expression> ::= (<expression> <operator> <exprerssion>)
+<expression> ::= if <expression> then <expression> else <expression>
+<number> ::= {0,..,9}+
+<operator> ::= + | - | * | /
